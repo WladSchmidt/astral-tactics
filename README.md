@@ -16,13 +16,9 @@ Instead of jumping straight into big game engines like Unity or Phaser, I wanted
 
 ## How I Built It & Using AI to Learn
 
-Throughout this project, I treated AI tools (like ChatGPT) as a 24/7 tutor and pair-programming partner rather than an automatic code generator:
+Astral Tactics started as a Foundation Year project at Solent University, where I also presented it to my class. I built it with heavy assistance from AI tools — to be transparent, much of the initial code was AI-generated, and my role was directing, testing and fine-tuning it rather than writing every line myself.
 
-* **Breaking down math & physics:** I used AI to help me understand and implement vector math for ship drift, acceleration, and angle calculations on the 2D plane.
-* **Troubleshooting input bugs:** When I ran into issues where shooting was interrupting movement (or keypresses were sticking), I used AI to talk through the event listeners and state management.
-* **Code review:** I used it to check my code structure, help me spot bad habits early, and learn cleaner ways to separate game logic from rendering.
-
-Using AI this way allowed me to learn much faster while still writing, testing, and debugging the code myself.
+Now in Year 1 of Computer Science, I am working through the codebase module by module to understand it properly — the game loop, vector physics, collision detection and input handling — and refactoring parts in my own code as I learn. My goal is to be able to explain and defend every system in the game, and to build my next projects from scratch.
 
 ---
 
